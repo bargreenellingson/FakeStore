@@ -2,7 +2,7 @@
     height: 100%;
 }
 
-.layoutBody {
+.siteBody {
     height: calc(100% - 104px);
     width: 100%;
     display: inline-block;

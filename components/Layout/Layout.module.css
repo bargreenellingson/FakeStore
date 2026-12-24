@@ -1,0 +1,9 @@
+.layout {
+    height: 100%;
+}
+
+.layoutBody {
+    height: calc(100% - 104px);
+    width: 100%;
+    display: inline-block;
+}

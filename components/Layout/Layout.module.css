@@ -1,0 +1,9 @@
+.layout {
+    height: 100%;
+}
+
+.siteBody {
+    height: calc(100% - 104px);
+    width: 100%;
+    display: inline-block;
+}

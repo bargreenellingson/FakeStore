@@ -4,8 +4,10 @@ import classes from './Layout.module.css';
 function Layout({ children }: any) {
     return (
         <div className={classes.layout}>
-            <Header/>
-            {children}
+            <Header />
+            <div className={classes.siteBody}>
+                {children}
+            </div>
         </div>
     )
 }

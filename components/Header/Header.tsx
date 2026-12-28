@@ -10,7 +10,11 @@ function Header() {
             <div className={classes.left}>
                 <div className={classes.siteLogo}>
                     <Link href={'/'}>
-                        <Image src={require('../../assets/fakestorelogo.png')} alt={'Website logo'}/>
+                        <Image
+                            src={require('../../assets/fakestorelogo.png')}
+                            alt={'Website logo'}
+                            width={250}
+                        />
                     </Link>
                 </div>
                 <CategoryMenu />
@@ -18,7 +22,6 @@ function Header() {
             <div className={classes.right}>
                 <AccountButton />
             </div>
-            
         </div>
     )
 }

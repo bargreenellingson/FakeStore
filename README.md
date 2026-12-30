@@ -2,8 +2,9 @@
 
 This is a simple website built using NextJS, React, Redux, and Typescript that queries data from [Fake Store API](https://fakestoreapi.com/). 
 
-Choose one or two of the feature requests below, then fork this project and implement the chosen feature(s) in your copy. 
-We would like you to spend about two hours of development time total on this challenge, and if you choose to target just one feature request we would like to see it more fully fleshed out/complete. 
+Choose one or two of the feature requests below, then clone this project and implement the chosen feature(s) in your copy. 
+Please limit your development time to approximately two hours. Unfinished submissions are welcome, and we'll discuss your priorities and reasoning during the technical interview. 
+Feel free to use AI, we just ask that you save your session/prompts to share with us and be ready to walk us through anything you submit.
 
 1. Add a login flow
     - Add a redux state to track user login status
